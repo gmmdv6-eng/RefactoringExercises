@@ -6,6 +6,10 @@ package com.refactoring.exercises;
 public class Ejercicio05 {
 
     public double calcularPrecioFinal(double precioBase, double tasaImpuesto, double descuento) {
-        return precioBase * (1 + tasaImpuesto) * (1 - descuento);
+        double Var = 1 + tasaImpuesto;
+		double Var2 = 1 - descuento;
+		double Var3 = precioBase * Var;
+		double Var4 = Var3 * Var2;
+		return Var4;
     }
 }
